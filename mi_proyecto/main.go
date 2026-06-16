@@ -57,6 +57,6 @@ func main(){
 
 		if cont2 > 5 {
 			break
-		}
+		}// esto es un comentario
 	}
 }
